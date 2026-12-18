@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+h5py>=3.10,<4
+numpy>=2.3.3,<3
+opencv-python-headless>=4.11,<4.12
+pillow>=12.3,<13
+age-and-gender==2.0.0
+onnxruntime>=1.23,<1.31

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>iWise London | Age Intelligence & Biometric Vision</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+  <!-- LONDON BIG BEN & THAMES NIGHTSCAPE -->
+  <div class="london-backdrop" aria-hidden="true">
+    <div class="stars"></div>
+    <div class="moon-halo"></div>
+    <div class="fog-layer"></div>
+
+    <svg class="skyline-svg" viewBox="0 0 1440 820" preserveAspectRatio="xMaxYMax slice">
+      <defs>
+        <linearGradient id="towerGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#1e293b"/>
+          <stop offset="100%" stop-color="#090d1a"/>
+        </linearGradient>
+        <radialGradient id="clockGlow" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#fffbeb"/>
+          <stop offset="55%" stop-color="#f5c369"/>
+          <stop offset="100%" stop-color="#b45309"/>
+        </radialGradient>
+        <linearGradient id="thamesWater" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#0b1326"/>
+          <stop offset="100%" stop-color="#040711"/>
+        </linearGradient>
+      </defs>
+
+      <!-- Distant London Eye Silhouette -->
+      <g opacity="0.28" stroke="#38bdf8" fill="none">
+        <circle cx="310" cy="540" r="115" stroke-width="2.5"/>
+        <circle cx="310" cy="540" r="95" stroke-width="1"/>
+        <line x1="310" y1="540" x2="250" y2="690" stroke-width="3"/>
+        <line x1="310" y1="540" x2="370" y2="690" stroke-width="3"/>
+      </g>
+
+      <!-- Palace of Westminster Roofline -->
+      <path d="M520 690 L520 575 L560 555 L600 575 L880 575 L910 545 L940 575 L1080 575 L1080 690 Z" fill="#0b1224" stroke="#1e293b" stroke-width="1.5"/>
+      <g fill="#f5c369" opacity="0.28">
+        <rect x="625" y="600" width="8" height="36" rx="4"/>
+        <rect x="650" y="600" width="8" height="36" rx="4"/>
+        <rect x="675" y="600" width="8" height="36" rx="4"/>
+        <rect x="700" y="600" width="8" height="36" rx="4"/>
+        <rect x="725" y="600" width="8" height="36" rx="4"/>
+        <rect x="750" y="600" width="8" height="36" rx="4"/>
+        <rect x="775" y="600" width="8" height="36" rx="4"/>
+        <rect x="800" y="600" width="8" height="36" rx="4"/>
+        <rect x="825" y="600" width="8" height="36" rx="4"/>
+      </g>
+
+      <!-- ELIZABETH TOWER (BIG BEN) -->
+      <g transform="translate(1070, 75)">
+        <polygon points="75,0 62,65 88,65" fill="#131c31" stroke="#f5c369" stroke-width="0.8"/>
+        <line x1="75" y1="-16" x2="75" y2="5" stroke="#f5c369" stroke-width="2"/>
+        <rect x="52" y="65" width="46" height="52" fill="url(#towerGrad)" stroke="#334155" stroke-width="1"/>
+        <polygon points="44,117 106,117 98,95 52,95" fill="#0f172a"/>
+        <rect x="34" y="117" width="82" height="92" rx="4" fill="url(#towerGrad)" stroke="#f5c369" stroke-width="1.4"/>
+        <circle cx="75" cy="163" r="31" fill="url(#clockGlow)" stroke="#78350f" stroke-width="3"/>
+        <circle cx="75" cy="163" r="26" fill="none" stroke="#451a03" stroke-width="1" stroke-dasharray="2 4.8"/>
+        <line id="bigben-hour" x1="75" y1="163" x2="75" y2="147" stroke="#1e1b18" stroke-width="2.6" stroke-linecap="round"/>
+        <line id="bigben-min" x1="75" y1="163" x2="92" y2="163" stroke="#1e1b18" stroke-width="1.8" stroke-linecap="round"/>
+        <circle cx="75" cy="163" r="2.5" fill="#1e1b18"/>
+
+        <rect x="40" y="209" width="70" height="406" fill="url(#towerGrad)" stroke="#1e293b" stroke-width="1.5"/>
+        <line x1="54" y1="215" x2="54" y2="610" stroke="#f5c369" stroke-opacity="0.18" stroke-width="1"/>
+        <line x1="68" y1="215" x2="68" y2="610" stroke="#f5c369" stroke-opacity="0.18" stroke-width="1"/>
+        <line x1="82" y1="215" x2="82" y2="610" stroke="#f5c369" stroke-opacity="0.18" stroke-width="1"/>
+        <line x1="96" y1="215" x2="96" y2="610" stroke="#f5c369" stroke-opacity="0.18" stroke-width="1"/>
+      </g>
+
+      <!-- Westminster Bridge -->
+      <rect x="0" y="678" width="1440" height="16" fill="#090e1c"/>
+      <path d="M0 694 Q180 662 360 694 Q540 662 720 694 Q900 662 1080 694 Q1260 662 1440 694 L1440 715 L0 715 Z" fill="#070b17"/>
+
+      <!-- River Thames & Golden Reflection -->
+      <rect x="0" y="694" width="1440" height="126" fill="url(#thamesWater)"/>
+      <g opacity="0.35" fill="#f5c369">
+        <ellipse cx="1145" cy="722" rx="34" ry="3"/>
+        <ellipse cx="1145" cy="742" rx="46" ry="3.5"/>
+        <ellipse cx="1145" cy="765" rx="28" ry="2.5"/>
+        <ellipse cx="1145" cy="790" rx="52" ry="3"/>
+      </g>
+    </svg>
+  </div>
+
+  <!-- FOREGROUND APPLICATION -->
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-crest">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f5c369" stroke-width="2">
+            <circle cx="12" cy="12" r="9"/>
+            <polyline points="12 7 12 12 15 14"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">iWISE LONDON</div>
+          <div class="brand-sub">Age Intelligence &amp; Neural Biometrics</div>
+        </div>
+      </div>
+
+      <div class="london-status">
+        <div id="london-clock">LDN --:--:-- UK</div>
+        <div class="status-pill" id="api-status-pill">
+          <span class="pulse-dot" id="api-status-dot"></span>
+          <span id="api-status-text" role="status">CHECKING API...</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <!-- LEFT PANEL: BIOMETRIC CAPTURE -->
+      <section class="glass-panel">
+        <div class="panel-header">
+          <div class="panel-title">
+            <span>Biometric Capture</span>
+            <span class="accent">// Portrait Input</span>
+          </div>
+
+          <div class="controls-right">
+            <div class="mode-switch">
+              <button class="mode-btn active" id="tab-upload" type="button">Upload Portrait</button>
+              <button class="mode-btn" id="tab-webcam" type="button">Live Camera</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="scanner-stage" id="scanner-stage" role="button" tabindex="0" aria-label="Choose a portrait image">
+          <div class="hud-corner hud-tl"></div>
+          <div class="hud-corner hud-tr"></div>
+          <div class="hud-corner hud-bl"></div>
+          <div class="hud-corner hud-br"></div>
+          <div class="scan-laser"></div>
+
+          <input type="file" id="file-input" accept="image/jpeg,image/png,image/webp" hidden />
+          <img id="preview-img" alt="Portrait Preview" />
+          <video id="webcam-video" autoplay playsinline muted></video>
+
+          <div class="upload-placeholder" id="upload-placeholder">
+            <div class="upload-icon">+</div>
+            <h3 class="placeholder-title">Drop Portrait Image or Click to Browse</h3>
+            <p class="placeholder-sub" id="capture-hint">JPG, PNG or WebP • One front-facing portrait works best</p>
+          </div>
+        </div>
+
+        <div class="action-bar">
+          <button class="btn-primary" id="analyze-btn" type="button" disabled>Estimate Age</button>
+          <button class="btn-secondary" id="reset-btn" type="button">Reset</button>
+        </div>
+      </section>
+
+      <!-- RIGHT PANEL: TELEMETRY & OUTPUT -->
+      <section class="glass-panel">
+        <div class="panel-header">
+          <div class="panel-title">
+            <span>Inference Telemetry</span>
+            <span class="accent">// Model Output</span>
+          </div>
+        </div>
+
+        <div class="result-hero">
+          <div>
+            <div class="age-readout-label">Estimated Age</div>
+            <div class="age-number" id="age-value">--<span class="age-unit">yrs</span></div>
+            <div class="exact-sub" id="exact-age-sub">Model estimate: --</div>
+          </div>
+          <div class="chronometer-ring">
+            <span class="ring-label">AI</span>
+          </div>
+        </div>
+
+        <div class="metric-grid">
+          <div class="metric-card">
+            <div class="metric-label">Analysis Input</div>
+            <div class="metric-val" id="analysis-input">Awaiting Input</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-label">Analysis Latency</div>
+            <div class="metric-val" id="latency-val">-- ms</div>
+          </div>
+        </div>
+
+        <div class="metric-card confidence-card">
+          <div class="confidence-header">
+            <span class="metric-label">Uncertainty</span>
+            <span class="confidence-percent">Not calibrated</span>
+          </div>
+        </div>
+
+        <div class="console-log" id="console-log" role="status" aria-live="polite">
+          <div>Age is estimated from appearance, not verified.</div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer-note">
+      iWise London • Westminster Neural Vision Interface • FastAPI &amp; TensorFlow
+    </footer>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>

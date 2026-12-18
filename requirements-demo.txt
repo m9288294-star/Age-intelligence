@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+python-multipart
+numpy>=1.26,<2
+opencv-python-headless==4.11.0.86
+pillow>=10
+onnxruntime>=1.23,<1.31
